@@ -13,7 +13,7 @@ export default function Header() {
       <div className="container flex h-16 max-w-screen-2xl items-center">
         <a href="#" className="mr-8 flex items-center">
           <span className="font-headline text-lg font-bold tracking-wider">
-            MA<span className="text-primary">LAV</span> FITNESS
+            APEX<span className="text-primary">ASSIST</span>
           </span>
         </a>
         <nav className="hidden items-center space-x-6 text-sm font-medium md:flex">

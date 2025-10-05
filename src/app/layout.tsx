@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'MA Lav Fitness Gym',
+  title: 'Apex Assist',
   description:
     'Premium equipment, expert guidance, and an atmosphere designed to push your limits. Start achieving your goals today.',
 };

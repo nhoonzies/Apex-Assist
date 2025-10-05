@@ -3,7 +3,7 @@ export default function Footer() {
     <footer className="border-t border-border/40 py-6">
       <div className="container mx-auto px-4">
         <p className="text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} MA Lav Fitness Gym. All rights reserved.
+          © {new Date().getFullYear()} Apex Assist. All rights reserved.
         </p>
       </div>
     </footer>
