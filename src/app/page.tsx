@@ -3,7 +3,7 @@ import HeroSection from '@/components/landing/hero-section';
 import FeaturesSection from '@/components/landing/features-section';
 import EquipmentSection from '@/components/landing/equipment-section';
 import PricingSection from '@/components/landing/pricing-section';
-import AiAssistantSection from '@/components/landing/ai-assistant-section';
+import FaqSection from '@/components/landing/faq-section';
 import Footer from '@/components/landing/footer';
 
 export default function Home() {
@@ -15,7 +15,7 @@ export default function Home() {
         <FeaturesSection />
         <EquipmentSection />
         <PricingSection />
-        <AiAssistantSection />
+        <FaqSection />
       </main>
       <Footer />
     </div>

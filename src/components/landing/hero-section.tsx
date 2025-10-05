@@ -25,7 +25,7 @@ export default function HeroSection() {
 
       <div className="relative z-10 mx-auto max-w-4xl text-center text-foreground">
         <h1 className="font-headline text-5xl font-extrabold tracking-tight text-gradient sm:text-7xl md:text-8xl">
-          Apex Assist: Smart FAQ
+          MA Lav Fitness Gym
         </h1>
         <p className="mx-auto mt-6 max-w-2xl text-lg text-foreground/80 md:text-xl">
           Premium equipment, expert guidance, and an atmosphere designed to push
