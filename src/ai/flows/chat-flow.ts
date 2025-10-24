@@ -54,13 +54,13 @@ const chatFlow = ai.defineFlow(
     outputSchema: ChatOutputSchema,
   },
   async ({history, question}) => {
-    const {output} = await ai.generate({
+    const response = await ai.generate({
       model: 'googleai/gemini-2.5-flash',
       system: gymInfo,
       history,
       prompt: question,
     });
 
-    return output ?? '';
+    return response.text;
   }
 );
