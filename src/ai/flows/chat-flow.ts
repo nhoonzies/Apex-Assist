@@ -47,33 +47,6 @@ export async function chat(input: ChatInput): Promise<ChatOutput> {
   return chatFlow(input);
 }
 
-const chatPrompt = ai.definePrompt(
-  {
-    name: 'chatPrompt',
-    input: {
-      schema: z.object({
-        history: z.array(z.custom<MessageData>()),
-        question: z.string(),
-      }),
-    },
-    output: {
-      schema: z.string(),
-    },
-    model: 'googleai/gemini-1.5-flash-latest',
-    system: gymInfo,
-    prompt: `{{question}}`,
-  },
-  async ({history, question}) => {
-    const {output} = await ai.generate({
-      model: 'googleai/gemini-1.5-flash-latest',
-      system: gymInfo,
-      history: history,
-      prompt: question,
-    });
-    return output ?? '';
-  }
-);
-
 const chatFlow = ai.defineFlow(
   {
     name: 'chatFlow',
