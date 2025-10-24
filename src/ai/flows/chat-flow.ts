@@ -56,9 +56,9 @@ const chatFlow = ai.defineFlow(
   async ({history, question}) => {
     const {output} = await ai.generate({
       model: 'googleai/gemini-1.5-flash-latest',
+      system: gymInfo,
       history,
       prompt: question,
-      system: gymInfo,
     });
 
     return output ?? '';
