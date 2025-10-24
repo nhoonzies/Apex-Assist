@@ -5,6 +5,7 @@ import EquipmentSection from '@/components/landing/equipment-section';
 import PricingSection from '@/components/landing/pricing-section';
 import FaqSection from '@/components/landing/faq-section';
 import Footer from '@/components/landing/footer';
+import AiChatSection from '@/components/landing/ai-chat-section';
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
         <EquipmentSection />
         <PricingSection />
         <FaqSection />
+        <AiChatSection />
       </main>
       <Footer />
     </div>

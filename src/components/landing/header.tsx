@@ -6,6 +6,7 @@ export default function Header() {
     { href: '#equipment', label: 'Equipment' },
     { href: '#pricing', label: 'Pricing' },
     { href: '#faq', label: 'FAQ' },
+    { href: '#ai-chat', label: 'AI Chat' },
   ];
 
   return (
