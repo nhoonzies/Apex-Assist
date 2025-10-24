@@ -15,7 +15,7 @@ import {
   CardDescription,
 } from '@/components/ui/card';
 import {ScrollArea} from '@/components/ui/scroll-area';
-import {Avatar, AvatarFallback, AvatarImage} from '../ui/avatar';
+import {Avatar, AvatarFallback} from '../ui/avatar';
 
 type Message = {
   role: 'user' | 'model';
@@ -80,14 +80,16 @@ export default function AiChatSection() {
           </p>
         </div>
         <div className="mx-auto mt-12 max-w-2xl">
-          <Card className="h-[600px] flex flex-col">
+          <Card className="flex h-[600px] flex-col">
             <CardHeader>
-              <CardTitle>Apex AI</CardTitle>
-              <CardDescription>
-                Your virtual guide to Apex Assist.
-              </CardDescription>
+              <div>
+                <CardTitle>Apex AI</CardTitle>
+                <CardDescription>
+                  Your virtual guide to Apex Assist.
+                </CardDescription>
+              </div>
             </CardHeader>
-            <CardContent className="flex-1 flex flex-col gap-4">
+            <CardContent className="flex flex-1 flex-col gap-4 overflow-hidden">
               <ScrollArea className="flex-1 pr-4" ref={scrollAreaRef}>
                 <div className="space-y-6">
                   {messages.map((message, index) => (
@@ -140,7 +142,10 @@ export default function AiChatSection() {
                   )}
                 </div>
               </ScrollArea>
-              <form onSubmit={handleSubmit} className="flex items-center gap-2">
+              <form
+                onSubmit={handleSubmit}
+                className="flex items-center gap-2"
+              >
                 <Input
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
