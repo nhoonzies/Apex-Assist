@@ -16,6 +16,7 @@ import {
 } from '@/components/ui/card';
 import {ScrollArea} from '@/components/ui/scroll-area';
 import {Avatar, AvatarFallback} from '../ui/avatar';
+import { marked } from 'marked';
 
 type Message = {
   role: 'user' | 'model';
@@ -67,6 +68,11 @@ export default function AiChatSection() {
     }
   };
 
+  const renderMessage = (text: string) => {
+    const dirtyHtml = marked(text, { breaks: true });
+    return { __html: dirtyHtml };
+  };
+
   return (
     <section id="ai-chat" className="py-20 sm:py-32">
       <div className="container mx-auto px-4">
@@ -112,12 +118,17 @@ export default function AiChatSection() {
                       <div
                         className={cn(
                           'max-w-xs rounded-lg px-4 py-2 text-sm sm:max-w-md',
+                          'prose dark:prose-invert',
                           message.role === 'user'
                             ? 'bg-primary text-primary-foreground'
                             : 'bg-muted'
                         )}
                       >
-                        <p>{message.text}</p>
+                        {message.role === 'user' ? (
+                          <p>{message.text}</p>
+                        ) : (
+                          <div dangerouslySetInnerHTML={renderMessage(message.text)} />
+                        )}
                       </div>
                       {message.role === 'user' && (
                         <Avatar className="h-8 w-8">
