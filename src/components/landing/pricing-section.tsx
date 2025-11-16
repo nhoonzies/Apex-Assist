@@ -1,8 +1,16 @@
 import { Button } from '@/components/ui/button';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription, CardFooter } from '@/components/ui/card';
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+  CardFooter,
+} from '@/components/ui/card';
 import { Check } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
+import Link from 'next/link';
 
 const plans = [
   {
@@ -74,7 +82,9 @@ export default function PricingSection() {
                 {plan.popular && (
                   <Badge className="absolute -top-3 right-6">Popular</Badge>
                 )}
-                <CardTitle className="font-headline text-3xl">{plan.name}</CardTitle>
+                <CardTitle className="font-headline text-3xl">
+                  {plan.name}
+                </CardTitle>
                 <CardDescription>{plan.description}</CardDescription>
               </CardHeader>
               <CardContent className="flex-1">
@@ -82,7 +92,9 @@ export default function PricingSection() {
                   <span className="font-headline text-5xl font-extrabold tracking-tight">
                     ₱{plan.price.toLocaleString()}
                   </span>
-                  <span className="ml-1 text-muted-foreground">{plan.pricePeriod}</span>
+                  <span className="ml-1 text-muted-foreground">
+                    {plan.pricePeriod}
+                  </span>
                 </div>
                 <ul className="mt-6 space-y-4">
                   {plan.features.map((feature) => (
@@ -94,12 +106,14 @@ export default function PricingSection() {
                 </ul>
               </CardContent>
               <CardFooter>
-                <Button
-                  className="w-full"
-                  variant={plan.popular ? 'default' : 'outline'}
-                >
-                  Sign Up
-                </Button>
+                <Link href="/demo" className="w-full">
+                  <Button
+                    className="w-full"
+                    variant={plan.popular ? 'default' : 'outline'}
+                  >
+                    Sign Up
+                  </Button>
+                </Link>
               </CardFooter>
             </Card>
           ))}

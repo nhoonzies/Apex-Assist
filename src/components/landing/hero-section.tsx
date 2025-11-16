@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Mouse } from 'lucide-react';
+import Link from 'next/link';
 
 export default function HeroSection() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-bg');
@@ -32,10 +33,14 @@ export default function HeroSection() {
           your limits. Start achieving your goals today.
         </p>
         <div className="mt-10 flex justify-center gap-4">
-          <Button size="lg">Start Your Trial</Button>
-          <Button size="lg" variant="outline">
-            View Plans
-          </Button>
+          <Link href="/demo">
+            <Button size="lg">Start Your Trial</Button>
+          </Link>
+          <a href="#pricing">
+            <Button size="lg" variant="outline">
+              View Plans
+            </Button>
+          </a>
         </div>
       </div>
 
