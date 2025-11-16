@@ -7,22 +7,94 @@
       "imageHint": "gym interior"
     },
     {
-      "id": "equipment-strength",
-      "description": "A collection of strength training equipment like dumbbells and racks.",
-      "imageUrl": "https://images.unsplash.com/photo-1729700985359-a7ffadd963f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdHJlbmd0aCUyMGVxdWlwbWVudHxlbnwwfHx8fDE3NTk1NTUxNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "strength equipment"
+      "id": "equipment-treadmill",
+      "description": "A modern treadmill in a gym.",
+      "imageUrl": "https://images.unsplash.com/photo-1633394782240-f81aba3f850d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmVhZG1pbGx8ZW58MHx8fHwxNzYzMjA1Mjk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "treadmill"
     },
     {
-      "id": "equipment-cardio",
-      "description": "A row of modern cardio machines like treadmills.",
-      "imageUrl": "https://images.unsplash.com/photo-1630128295920-627fb9aff5a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYXJkaW8lMjBtYWNoaW5lc3xlbnwwfHx8fDE3NTk2MzI1MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cardio machines"
+      "id": "equipment-dumbbell",
+      "description": "A rack of dumbbells.",
+      "imageUrl": "https://images.unsplash.com/photo-1668511846587-18c2e8b77b90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkdW1iYmVsbCUyMGFyZWF8ZW58MHx8fHwxNzYzMzEzMTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dumbbell area"
     },
     {
-      "id": "equipment-functional",
-      "description": "An area with functional training equipment like kettlebells and ropes.",
-      "imageUrl": "https://images.unsplash.com/photo-1536922246289-88c42f957773?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmdW5jdGlvbmFsJTIwdHJhaW5pbmd8ZW58MHx8fHwxNzU5NTU1MTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "functional training"
+      "id": "equipment-peck-deck",
+      "description": "A peck deck machine.",
+      "imageUrl": "https://images.unsplash.com/photo-1694859606969-d650accaa3b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZWNrJTIwZGVja3xlbnwwfHx8fDE3NjMzMTMxMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "peck deck"
+    },
+    {
+      "id": "equipment-shoulder-press",
+      "description": "A shoulder press machine.",
+      "imageUrl": "https://images.unsplash.com/photo-1615746361842-33eaad7d1263?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaG91bGRlciUyMHByZXNzfGVufDB8fHx8MTc2MzI4NTMwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shoulder press"
+    },
+    {
+      "id": "equipment-cable-machine",
+      "description": "A cable machine in a gym.",
+      "imageUrl": "https://images.unsplash.com/photo-1661593073138-db1b788304e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYWJsZSUyMG1hY2hpbmV8ZW58MHx8fHwxNzYzMzEzMTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cable machine"
+    },
+    {
+      "id": "equipment-lat-pulldown",
+      "description": "A lat pull down machine.",
+      "imageUrl": "https://images.unsplash.com/photo-1534872850130-5355701fcc89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsYXQlMjBwdWxsZG93bnxlbnwwfHx8fDE3NjMyNTI3MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lat pulldown"
+    },
+    {
+      "id": "equipment-bench-press",
+      "description": "A bench press station.",
+      "imageUrl": "https://images.unsplash.com/photo-1704223523449-ca3925f89dcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiZW5jaCUyMHByZXNzfGVufDB8fHx8MTc2MzI4NTMwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bench press"
+    },
+    {
+      "id": "equipment-squat-rack",
+      "description": "A squat rack.",
+      "imageUrl": "https://images.unsplash.com/photo-1624513764372-a4eb7b334c62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3F1YXQlMjByYWNrfGVufDB8fHx8MTc2MzMxMzEwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "squat rack"
+    },
+    {
+      "id": "equipment-leg-press",
+      "description": "A leg press machine.",
+      "imageUrl": "https://images.unsplash.com/photo-1744551612249-655d096b9f95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZWclMjBwcmVzc3xlbnwwfHx8fDE3NjMyODUzMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leg press"
+    },
+    {
+      "id": "equipment-leg-extension",
+      "description": "A leg extension machine.",
+      "imageUrl": "https://images.unsplash.com/photo-1762492903699-2813b019d8ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZWclMjBleHRlbnNpb258ZW58MHx8fHwxNzYzMjUyNzIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leg extension"
+    },
+    {
+      "id": "equipment-incline-chest",
+      "description": "An incline chest press machine.",
+      "imageUrl": "https://images.unsplash.com/photo-1659900872152-e11455714df8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxpbmNsaW5lJTIwY2hlc3R8ZW58MHx8fHwxNzYzMzEzMTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "incline chest"
+    },
+    {
+      "id": "equipment-flat-chest",
+      "description": "A flat chest press machine.",
+      "imageUrl": "https://images.unsplash.com/photo-1762280237740-5a9292e527ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmbGF0JTIwY2hlc3R8ZW58MHx8fHwxNzYzMzEzMTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flat chest"
+    },
+    {
+      "id": "equipment-machine-shrug",
+      "description": "A machine shrug (trap) machine.",
+      "imageUrl": "https://picsum.photos/seed/machine-shrug/400/400",
+      "imageHint": "machine shrug"
+    },
+    {
+      "id": "equipment-rowing-machine",
+      "description": "A rowing machine.",
+      "imageUrl": "https://images.unsplash.com/photo-1706029831332-67734fbf73d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb3dpbmclMjBtYWNoaW5lfGVufDB8fHx8MTc2MzMxMzEwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rowing machine"
+    },
+    {
+      "id": "equipment-boxing-bag",
+      "description": "A boxing bag.",
+      "imageUrl": "https://images.unsplash.com/photo-1584863528123-65b675cc9009?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxib3hpbmclMjBiYWd8ZW58MHx8fHwxNzYzMzEzMTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boxing bag"
     }
   ]
 }

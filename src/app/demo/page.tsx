@@ -31,6 +31,9 @@ const formSchema = z.object({
   email: z.string().email({
     message: 'Please enter a valid email address.',
   }),
+  password: z.string().min(8, {
+    message: 'Password must be at least 8 characters.',
+  }),
 });
 
 type FormData = z.infer<typeof formSchema>;
@@ -42,6 +45,7 @@ export default function DemoPage() {
     defaultValues: {
       fullName: '',
       email: '',
+      password: '',
     },
   });
 
@@ -97,6 +101,22 @@ export default function DemoPage() {
                     <FormControl>
                       <Input
                         type="email"
+                        {...field}
+                      />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+              <FormField
+                control={form.control}
+                name="password"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Password</FormLabel>
+                    <FormControl>
+                      <Input
+                        type="password"
                         {...field}
                       />
                     </FormControl>
