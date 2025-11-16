@@ -43,6 +43,12 @@ const equipment = [
   {
     title: 'Machine Shrug',
   },
+  {
+    title: 'Rowing Machine',
+  },
+  {
+    title: 'Elliptical Trainer',
+  },
 ];
 
 export default function EquipmentSection() {
