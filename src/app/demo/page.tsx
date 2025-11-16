@@ -82,7 +82,7 @@ export default function DemoPage() {
                   <FormItem>
                     <FormLabel>Full Name</FormLabel>
                     <FormControl>
-                      <Input placeholder="John Doe" {...field} />
+                      <Input {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -97,7 +97,6 @@ export default function DemoPage() {
                     <FormControl>
                       <Input
                         type="email"
-                        placeholder="john.doe@example.com"
                         {...field}
                       />
                     </FormControl>
