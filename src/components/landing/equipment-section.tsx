@@ -47,7 +47,7 @@ const equipment = [
     title: 'Rowing Machine',
   },
   {
-    title: 'Elliptical Trainer',
+    title: 'Boxing Bag',
   },
 ];
 
