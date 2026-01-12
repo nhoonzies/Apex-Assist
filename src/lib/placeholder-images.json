@@ -15,14 +15,14 @@
     {
       "id": "equipment-dumbbell",
       "description": "A rack of dumbbells.",
-      "imageUrl": "https://images.unsplash.com/photo-1668511846587-18c2e8b77b90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkdW1iYmVsbCUyMGFyZWF8ZW58MHx8fHwxNzYzMzEzMTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326413.appspot.com/49a71a39-2a91-4966-8809-f818818f97b4.png",
       "imageHint": "dumbbell area"
     },
     {
       "id": "equipment-peck-deck",
       "description": "A peck deck machine.",
-      "imageUrl": "https://images.unsplash.com/photo-1694859606969-d650accaa3b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZWNrJTIwZGVja3xlbnwwfHx8fDE3NjMzMTMxMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "peck deck"
+      "imageUrl": "https://storage.googleapis.com/aip-dev-product-326413.appspot.com/49a71a39-2a91-4966-8809-f818818f97b4.png",
+      "imageHint": "pec deck"
     },
     {
       "id": "equipment-shoulder-press",

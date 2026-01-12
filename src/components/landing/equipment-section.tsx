@@ -15,7 +15,7 @@ const equipment = [
     imageId: 'equipment-dumbbell',
   },
   {
-    title: 'Peck Deck',
+    title: 'Pec Deck',
     imageId: 'equipment-peck-deck',
   },
   {
