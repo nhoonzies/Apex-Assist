@@ -41,6 +41,16 @@ const faqCategories = [
         answer:
           'Yes! We offer a 3-day free trial for all new visitors. Come in, try our equipment, and experience the Apex Assist atmosphere for yourself.',
       },
+      {
+        question: 'How do I pay for my membership?',
+        answer:
+          'We accept payments via credit/debit card, online bank transfer, and GCash. You can manage your payments easily through our member mobile app.',
+      },
+      {
+        question: 'Are there discounts for students or corporations?',
+        answer:
+          'Yes, we offer special discounts for students and have corporate packages available. Please present a valid ID at the front desk or contact our corporate accounts manager for more details.',
+      },
     ],
   },
   {
@@ -70,6 +80,16 @@ const faqCategories = [
         question: 'Is there Wi-Fi available?',
         answer:
           'Yes, we provide free high-speed Wi-Fi for all our members. You can stream music or videos while you work out.',
+      },
+      {
+        question: 'Do you have a swimming pool?',
+        answer:
+          'While we do not have a swimming pool, our Elite members have access to our spa and recovery amenities, which include a sauna and steam room.',
+      },
+      {
+        question: 'What are the peak hours?',
+        answer:
+          'Our busiest times are typically on weekdays from 5 PM to 8 PM. If you prefer a quieter workout, we recommend visiting during off-peak hours in the morning, early afternoon, or late at night.',
       },
     ],
   },
@@ -102,6 +122,16 @@ const faqCategories = [
         answer:
           "No problem at all! Our trainers are fantastic with beginners. We recommend starting with a free fitness assessment to build a plan that's right for you.",
       },
+      {
+        question: 'Can I choose my personal trainer?',
+        answer:
+          "Of course. You can view our trainers' profiles and specializations on our website or in the app and choose the one that best fits your goals and personality.",
+      },
+      {
+        question: 'How long are the group classes?',
+        answer:
+          'Most of our group classes run for 45 to 60 minutes, including a warm-up and cool-down period. You can check the specific duration for each class on our schedule.',
+      },
     ],
   },
   {
@@ -133,6 +163,16 @@ const faqCategories = [
         answer:
           'Yes, we have a heavy boxing bag available for members to use for their cardio and strength training.',
       },
+      {
+        question: 'Do I need to book equipment in advance?',
+        answer:
+          'Most of our equipment is available on a first-come, first-served basis. However, our Elite members have priority access, which can be helpful during peak hours.',
+      },
+      {
+        question: "What if I don't know how to use a machine?",
+        answer:
+          "Don't hesitate to ask! Our friendly staff and trainers are always on the floor and happy to demonstrate how to use any piece of equipment safely and effectively.",
+      },
     ],
   },
   {
@@ -162,6 +202,16 @@ const faqCategories = [
         question: 'How do I get started?',
         answer:
           "It's easy! You can sign up online through our pricing section or visit us in person to get a tour and sign up at the front desk. We look forward to seeing you!",
+      },
+      {
+        question: 'Do you sell supplements or drinks?',
+        answer:
+          'Yes, we have a juice and supplement bar where you can purchase protein shakes, energy drinks, and various nutritional supplements to support your workout.',
+      },
+      {
+        question: 'Is there a lost and found?',
+        answer:
+          'Yes. If you believe you have left something at the gym, please inquire at the front desk. We keep found items for 30 days.',
       },
     ],
   },
