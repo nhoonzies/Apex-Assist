@@ -15,13 +15,13 @@
     {
       "id": "equipment-dumbbell",
       "description": "A rack of dumbbells.",
-      "imageUrl": "https://images.unsplash.com/photo-1584735935634-29d54b3243e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkdW1iYmVsbCUyMGFyZWF8ZW58MHx8fHwxNzcyMjIzMTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1668511846587-18c2e8b77b90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkdW1iYmVsbCUyMGFyZWF8ZW58MHx8fHwxNzY4NjMzOTk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dumbbell area"
     },
     {
       "id": "equipment-peck-deck",
       "description": "A pec deck machine.",
-      "imageUrl": "https://images.unsplash.com/photo-1541534401786-204b89595466?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWMlMjBkZWNrJTIwbWFjaGluZXxlbnwwfHx8fDE3NzIyMjMyNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1660608881756-c9acf9b4a41f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWMlMjBkZWNrfGVufDB8fHx8MTc2ODYzMzYzMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "pec deck"
     },
     {
@@ -87,13 +87,13 @@
     {
       "id": "equipment-rowing-machine",
       "description": "A rowing machine.",
-      "imageUrl": "https://images.unsplash.com/photo-1706029831332-67734fbf73d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb3dpbmclMjBtYWNoaW5lfGVufDB8fHx8MTc2MzMxMzEwNXww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1706029831332-67734fbf73d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb3dpbmclMjBtYWNoaW5lfGVufDB8fHx8MTc2MzMxMzEwNXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "rowing machine"
     },
     {
       "id": "equipment-boxing-bag",
       "description": "A boxing bag.",
-      "imageUrl": "https://images.unsplash.com/photo-1584863528123-65b675cc9009?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxib3hpbmclMjBiYWd8ZW58MHx8fHwxNzYzMzEzMTA1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1584863528123-65b675cc9009?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxib3hpbmclMjBiYWd8ZW58MHx8fHwxNzYzMzEzMTA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "boxing bag"
     }
   ]
