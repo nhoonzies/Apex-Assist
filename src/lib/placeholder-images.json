@@ -15,13 +15,13 @@
     {
       "id": "equipment-dumbbell",
       "description": "A rack of dumbbells.",
-      "imageUrl": "https://images.unsplash.com/photo-1599058917212-d750089bc07e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkdW1iYmVsbCUyMGFyZWF8ZW58MHx8fHwxNzY0MDYwNzYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1581009137042-c552b485697a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxneW0lMjBlcXVpcG1lbnR8ZW58MHx8fHwxNzY0MDYwOTA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dumbbell area"
     },
     {
       "id": "equipment-peck-deck",
       "description": "A pec deck machine.",
-      "imageUrl": "https://images.unsplash.com/photo-1594735549882-9381d1e43899?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNzk3ODV8MHwxfHNlYXJjaHwxfHxidXR0ZXJmbHklMjBtYWNoaW5lfGVufDB8fHx8MTY5OTU1MDYxMXww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1679560474297-85b8c1906f38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZWMlMjBkZWNrfGVufDB8fHx8MTc2ODYzMzYzMnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "pec deck"
     },
     {
