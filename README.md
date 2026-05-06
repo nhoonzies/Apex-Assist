@@ -51,11 +51,8 @@ npm run lint
 npm run build
 ```
 
-- Optional safety scan before first push:
 
-```bash
-rg -n "AIza|sk-|SECRET|TOKEN|PRIVATE KEY" .
-```
+
 
 ## Snapshots
 
