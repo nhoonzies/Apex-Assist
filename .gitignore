@@ -23,6 +23,9 @@
 # misc
 .DS_Store
 *.pem
+.vscode/
+.agents/
+studio.json
 
 # debug
 npm-debug.log*
@@ -39,6 +42,7 @@ next-env.d.ts
 
 .genkit/*
 .env*
+!.env.example
 
 # firebase
 firebase-debug.log
