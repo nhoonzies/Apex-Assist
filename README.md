@@ -56,3 +56,17 @@ npm run build
 ```bash
 rg -n "AIza|sk-|SECRET|TOKEN|PRIVATE KEY" .
 ```
+
+## Snapshots
+
+<img width="1876" height="922" alt="image" src="https://github.com/user-attachments/assets/71f4ca5c-01dd-4eab-a6e1-e64a4bcf8743" />
+<img width="1877" height="746" alt="image" src="https://github.com/user-attachments/assets/99d7836a-45d2-4599-88ad-ffe0268da294" />
+<img width="1861" height="714" alt="image" src="https://github.com/user-attachments/assets/fb133b67-a662-4bec-bce9-26e49a2749da" />
+<img width="1871" height="879" alt="image" src="https://github.com/user-attachments/assets/a7b6b726-2a50-466e-89e1-ac9a97be97d1" />
+<img width="1878" height="911" alt="image" src="https://github.com/user-attachments/assets/6ad21e5c-8955-4453-b301-996cc90509ce" />
+<img width="1875" height="914" alt="image" src="https://github.com/user-attachments/assets/a5f55f35-2c4a-4569-97a1-9442b47e732e" />
+
+
+
+
+
